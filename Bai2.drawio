@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36">
+  <diagram name="Trang-1" id="Abr15eXFgSMF3wG6GRnw">
+    <mxGraphModel dx="896" dy="488" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ibreod9qWattMPF9lyHg-21" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="STUDENTS" vertex="1">
+          <mxGeometry height="167" width="299" x="91" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-22" parent="ibreod9qWattMPF9lyHg-21" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1">
+          <mxGeometry height="47" width="299" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-23" parent="ibreod9qWattMPF9lyHg-22" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="vachar(20)" vertex="1">
+          <mxGeometry height="47" width="89" as="geometry">
+            <mxRectangle height="47" width="89" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-24" parent="ibreod9qWattMPF9lyHg-22" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="Ma_sinh_vien" vertex="1">
+          <mxGeometry height="47" width="158" x="89" as="geometry">
+            <mxRectangle height="47" width="158" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-25" parent="ibreod9qWattMPF9lyHg-22" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="47" width="52" x="247" as="geometry">
+            <mxRectangle height="47" width="52" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-26" parent="ibreod9qWattMPF9lyHg-21" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1">
+          <mxGeometry height="47" width="299" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-27" parent="ibreod9qWattMPF9lyHg-26" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="nvarchar(100)" vertex="1">
+          <mxGeometry height="47" width="89" as="geometry">
+            <mxRectangle height="47" width="89" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-28" parent="ibreod9qWattMPF9lyHg-26" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="Fullname" vertex="1">
+          <mxGeometry height="47" width="158" x="89" as="geometry">
+            <mxRectangle height="47" width="158" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-29" parent="ibreod9qWattMPF9lyHg-26" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="47" width="52" x="247" as="geometry">
+            <mxRectangle height="47" width="52" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-30" parent="ibreod9qWattMPF9lyHg-21" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1">
+          <mxGeometry height="47" width="299" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-31" parent="ibreod9qWattMPF9lyHg-30" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="varchar(10)" vertex="1">
+          <mxGeometry height="47" width="89" as="geometry">
+            <mxRectangle height="47" width="89" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-32" parent="ibreod9qWattMPF9lyHg-30" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="Class" vertex="1">
+          <mxGeometry height="47" width="158" x="89" as="geometry">
+            <mxRectangle height="47" width="158" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-33" parent="ibreod9qWattMPF9lyHg-30" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="47" width="52" x="247" as="geometry">
+            <mxRectangle height="47" width="52" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
